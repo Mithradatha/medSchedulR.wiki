@@ -1,4 +1,4 @@
-***USER PERMISSIONS
+# USER PERMISSIONS
 
 To read calendar data, an application must include the READ_CALENDAR permission in its manifest file. It must include the WRITE_CALENDAR permission to delete, insert or update calendar data:
 
@@ -7,10 +7,9 @@ To read calendar data, an application must include the READ_CALENDAR permission 
     <uses-sdk android:minSdkVersion="14" />
     <uses-permission android:name="android.permission.READ_CALENDAR" />
     <uses-permission android:name="android.permission.WRITE_CALENDAR" />
-    ...
 </manifest>
 
-***ADDING REMINDERS
+# ADDING REMINDERS
 
 This example adds a reminder to an event. The reminder fires 15 minutes before the event.
 
